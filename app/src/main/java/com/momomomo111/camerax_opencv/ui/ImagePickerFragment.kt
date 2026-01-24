@@ -137,8 +137,8 @@ class ImagePickerFragment : Fragment() {
             2 -> Params.GaussianBlurParams(5.0, 0.0, 0.0) // GaussianBlur
             3 -> Params.ThresholdParams(128.0, 255.0) // Threshold
             4 -> Params.CannyParams(100.0, 200.0) // Canny
-            5 -> Params.RgbExtractionParams(255.0, 255.0, 255.0, 0.0, 0.0, 0.0) // RGB Extraction
-            6 -> Params.HsvExtractionParams(180.0, 255.0, 255.0, 0.0, 0.0, 0.0) // HSV Extraction
+            5 -> Params.RgbExtractionParams(255.0, 255.0, 255.0, 0.0, 0.0, 0.0) // RGB Extraction (upper then lower)
+            6 -> Params.HsvExtractionParams(180.0, 255.0, 255.0, 0.0, 0.0, 0.0) // HSV Extraction (upper then lower)
             7 -> Params.ErodeParams(3, 1) // Erode
             8 -> Params.DilateParams(3, 1) // Dilate
             else -> return
