@@ -71,4 +71,7 @@
     <string name="dilate_nav">Dilate</string>
     <string name="repository_url">https://github.com/momomomo111/camerax_opencv</string>
     <string name="vibration_enable">vibrationEnable</string>
+    <string name="image_picker_nav">Image Picker</string>
+    <string name="select_image">Select Image from Gallery</string>
+    <string name="apply_filter">Apply Filter</string>
 </resources>
