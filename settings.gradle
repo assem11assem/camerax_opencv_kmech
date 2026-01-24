@@ -1,7 +1,2 @@
 include ':app'
 rootProject.name = "camerax_opencv"
-
-def opencvsdk='./OpenCV-android-sdk'
-//def opencvsdk='/<path to OpenCV-android-sdk>'
-include ':opencv'
-project(':opencv').projectDir = new File(opencvsdk + '/sdk')

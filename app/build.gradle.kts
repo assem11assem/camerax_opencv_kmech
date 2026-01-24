@@ -16,9 +16,13 @@ android {
         versionName = "1.3.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        
+        // Fork identifier
+        buildConfigField("String", "FORK_NAME", "\"kjmeichtry fork\"")
     }
     buildFeatures {
         viewBinding = true
+        buildConfig = true
     }
     buildTypes {
         getByName("release") {
