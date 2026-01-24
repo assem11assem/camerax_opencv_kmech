@@ -6,6 +6,8 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
+import com.momomomo111.camerax_opencv.BuildConfig
+import com.momomomo111.camerax_opencv.R
 import com.momomomo111.camerax_opencv.data.GrayscaleViewModel
 import com.momomomo111.camerax_opencv.databinding.FragmentGrayscaleBinding
 import com.momomomo111.camerax_opencv.util.CameraUtil
@@ -28,6 +30,9 @@ class GrayScaleFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+
+        // Set fork indicator text
+        binding.forkIndicator.text = getString(R.string.fork_indicator, BuildConfig.VERSION_NAME)
 
         CameraUtil.startCamera(
             requireContext(),

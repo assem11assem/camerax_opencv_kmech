@@ -7,6 +7,7 @@ import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
 import androidx.navigation.fragment.navArgs
+import com.momomomo111.camerax_opencv.BuildConfig
 import com.momomomo111.camerax_opencv.R
 import com.momomomo111.camerax_opencv.data.CannyViewModel
 import com.momomomo111.camerax_opencv.databinding.FragmentCannyBinding
@@ -35,6 +36,9 @@ class CannyFragment : Fragment() {
         super.onViewCreated(view, savedInstanceState)
 
         val enableVibration = args.vibrationEnable
+
+        // Set fork indicator text
+        binding.forkIndicator.text = getString(R.string.fork_indicator, BuildConfig.VERSION_NAME)
 
         CameraUtil.startCamera(
             requireContext(),
