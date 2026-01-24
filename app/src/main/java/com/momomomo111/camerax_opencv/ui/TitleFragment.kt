@@ -71,6 +71,9 @@ class TitleFragment : Fragment() {
             view.findNavController()
                 .navigate(TitleFragmentDirections.actionTitleFragmentToDilateFragment(isChecked))
         }
+        binding.imagePickerButton.setOnClickListener { view: View ->
+            view.findNavController().navigate(R.id.action_titleFragment_to_imagePickerFragment)
+        }
         if (!CameraUtil.checkPermissions(requireContext())) {
             CameraUtil.userRequestPermissions(requireActivity())
         }

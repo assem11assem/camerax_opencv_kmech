@@ -35,6 +35,9 @@
         <action
             android:id="@+id/action_titleFragment_to_dilateFragment"
             app:destination="@id/dilateFragment" />
+        <action
+            android:id="@+id/action_titleFragment_to_imagePickerFragment"
+            app:destination="@id/imagePickerFragment" />
     </fragment>
     <fragment
         android:id="@+id/gaussianBlurFragment"
@@ -112,4 +115,8 @@
             android:defaultValue="false"
             app:argType="boolean" />
     </fragment>
+    <fragment
+        android:id="@+id/imagePickerFragment"
+        android:name="com.momomomo111.camerax_opencv.ui.ImagePickerFragment"
+        android:label="@string/image_picker_nav"/>
 </navigation>

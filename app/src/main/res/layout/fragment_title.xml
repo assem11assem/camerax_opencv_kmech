@@ -93,6 +93,16 @@
         android:layout_height="wrap_content"
         android:text="@string/dilate_nav"
         android:textAllCaps="false"
+        app:layout_constraintBottom_toTopOf="@id/imagePickerButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/imagePickerButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/image_picker_nav"
+        android:textAllCaps="false"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />
