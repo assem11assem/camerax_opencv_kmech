@@ -106,9 +106,9 @@ class ImagePickerFragment : Fragment() {
     
     private fun loadImage(uri: Uri) {
         try {
-            val inputStream: InputStream? = requireContext().contentResolver.openInputStream(uri)
-            originalBitmap = BitmapFactory.decodeStream(inputStream)
-            inputStream?.close()
+            requireContext().contentResolver.openInputStream(uri)?.use { inputStream ->
+                originalBitmap = BitmapFactory.decodeStream(inputStream)
+            }
             
             originalBitmap?.let {
                 binding.imageView.setImageBitmap(it)
