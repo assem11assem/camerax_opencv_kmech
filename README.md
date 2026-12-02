@@ -1,7 +1,7 @@
 # About
 Check the results of real-time processing of images from a camera using the OpenCV library.
 
-- OpenCV official website: https://opencv.org/
+- OpenCV official website: https://opencv.org/ 
 - OpenCV official GitHub page: https://github.com/opencv/opencv
 
 # Run on Your Android Phone
